@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1wzv852",
   "t3_1wzvdpl",
   "t3_1x00kwu",
   "t3_1x04i8s",
@@ -499,7 +498,8 @@
   "t3_1y8jt8z",
   "t3_1y8kjpf",
   "t3_1y8maf5",
-  "t3_1y8napk"
+  "t3_1y8napk",
+  "t3_1y8orls"
  ],
  "fails": {},
  "titles": {
@@ -841,9 +841,10 @@
   "armoredcorecancelledmovieconceptart": 1795970756.6895938,
   "ninesolsratedforswitch2bytheesrbpegi": 1795972754.0601966,
   "lastsentinelopenworldscreenshots": 1795974526.6921144,
-  "averticalslicedemoforninesolsdatedfebruary17th2022hasleaked": 1795978961.0540795
+  "averticalslicedemoforninesolsdatedfebruary17th2022hasleaked": 1795978961.0540795,
+  "weeklyplayernumbersforsomeofthemostpopularps5games": 1795985317.3199534
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1795984245.0098534
+ "last_ok": 1795985132.9328034
 }
