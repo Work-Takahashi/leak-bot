@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1wz8i4z",
   "t3_1wzc63y",
   "t3_1wzdl75",
   "t3_1wze4fs",
@@ -499,7 +498,8 @@
   "t3_1y7pwia",
   "t3_1y7tztz",
   "t3_1y7umby",
-  "t3_1y7yl22"
+  "t3_1y7yl22",
+  "t3_1y80rp6"
  ],
  "fails": {},
  "titles": {
@@ -832,9 +832,10 @@
   "cancelledcowboybebopgame": 1795829479.9174273,
   "anycontentyouneedofgirlstelegramyumyum110": 1795834009.1354964,
   "playgtaviinyourbrowsernodownloadrequired": 1795853755.9532056,
-  "cowboybebopcancelledgamescreenshots": 1795884648.7425177
+  "cowboybebopcancelledgamescreenshots": 1795884648.7425177,
+  "cancelledstarwarsorcagameplayconcept": 1795913254.2608423
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1795911330.716906
+ "last_ok": 1795913132.634465
 }
