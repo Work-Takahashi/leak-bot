@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1wzktij",
   "t3_1wzl9kj",
   "t3_1wztpz4",
   "t3_1wzv852",
@@ -499,7 +498,8 @@
   "t3_1y8ez2l",
   "t3_1y8he5g",
   "t3_1y8il7t",
-  "t3_1y8jt8z"
+  "t3_1y8jt8z",
+  "t3_1y8kjpf"
  ],
  "fails": {},
  "titles": {
@@ -839,9 +839,10 @@
   "addherontelelisa5066": 1795960087.2715197,
   "xboxelitecontroller3prototype": 1795967207.7919986,
   "armoredcorecancelledmovieconceptart": 1795970756.6895938,
-  "ninesolsratedforswitch2bytheesrbpegi": 1795972754.0601966
+  "ninesolsratedforswitch2bytheesrbpegi": 1795972754.0601966,
+  "lastsentinelopenworldscreenshots": 1795974526.6921144
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1795973443.6240764
+ "last_ok": 1795974332.7727776
 }
