@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1wzfy3q",
   "t3_1wziy9w",
   "t3_1wzjo8w",
   "t3_1wzktij",
@@ -499,7 +498,8 @@
   "t3_1y80rp6",
   "t3_1y82k38",
   "t3_1y82ub7",
-  "t3_1y8ez2l"
+  "t3_1y8ez2l",
+  "t3_1y8he5g"
  ],
  "fails": {},
  "titles": {
@@ -836,9 +836,10 @@
   "cancelledstarwarsorcagameplayconcept": 1795913254.2608423,
   "wutangriseofthedeceiverfootage": 1795917686.949051,
   "shortvideoclipofcancelledcowboybebopgame": 1795918652.4669833,
-  "addherontelelisa5066": 1795960087.2715197
+  "addherontelelisa5066": 1795960087.2715197,
+  "xboxelitecontroller3prototype": 1795967207.7919986
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1795966247.4644718
+ "last_ok": 1795967131.0973716
 }
