@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1wzdl75",
   "t3_1wze4fs",
   "t3_1wzfy3q",
   "t3_1wziy9w",
@@ -499,7 +498,8 @@
   "t3_1y7umby",
   "t3_1y7yl22",
   "t3_1y80rp6",
-  "t3_1y82k38"
+  "t3_1y82k38",
+  "t3_1y82ub7"
  ],
  "fails": {},
  "titles": {
@@ -834,9 +834,10 @@
   "playgtaviinyourbrowsernodownloadrequired": 1795853755.9532056,
   "cowboybebopcancelledgamescreenshots": 1795884648.7425177,
   "cancelledstarwarsorcagameplayconcept": 1795913254.2608423,
-  "wutangriseofthedeceiverfootage": 1795917686.949051
+  "wutangriseofthedeceiverfootage": 1795917686.949051,
+  "shortvideoclipofcancelledcowboybebopgame": 1795918652.4669833
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1795917651.2896738
+ "last_ok": 1795918534.242393
 }
