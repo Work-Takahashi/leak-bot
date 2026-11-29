@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1wztpz4",
   "t3_1wzv852",
   "t3_1wzvdpl",
   "t3_1x00kwu",
@@ -499,7 +498,8 @@
   "t3_1y8il7t",
   "t3_1y8jt8z",
   "t3_1y8kjpf",
-  "t3_1y8maf5"
+  "t3_1y8maf5",
+  "t3_1y8napk"
  ],
  "fails": {},
  "titles": {
@@ -843,7 +843,7 @@
   "lastsentinelopenworldscreenshots": 1795974526.6921144,
   "averticalslicedemoforninesolsdatedfebruary17th2022hasleaked": 1795978961.0540795
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1795979739.399488
+ "last_ok": 1795981532.7351031
 }
