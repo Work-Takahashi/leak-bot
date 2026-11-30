@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1wzvdpl",
   "t3_1x00kwu",
   "t3_1x04i8s",
   "t3_1x04n7l",
@@ -499,7 +498,8 @@
   "t3_1y8kjpf",
   "t3_1y8maf5",
   "t3_1y8napk",
-  "t3_1y8orls"
+  "t3_1y8orls",
+  "t3_1y8t71m"
  ],
  "fails": {},
  "titles": {
@@ -842,9 +842,10 @@
   "ninesolsratedforswitch2bytheesrbpegi": 1795972754.0601966,
   "lastsentinelopenworldscreenshots": 1795974526.6921144,
   "averticalslicedemoforninesolsdatedfebruary17th2022hasleaked": 1795978961.0540795,
-  "weeklyplayernumbersforsomeofthemostpopularps5games": 1795985317.3199534
+  "weeklyplayernumbersforsomeofthemostpopularps5games": 1795985317.3199534,
+  "starwarsorcaconceptart": 1795996928.0438716
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1795995934.5814674
+ "last_ok": 1795996850.6420412
 }
