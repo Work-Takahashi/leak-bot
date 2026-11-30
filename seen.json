@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x0raiw",
   "t3_1x0u0si",
   "t3_1x0vy6s",
   "t3_1x0wlo8",
@@ -499,7 +498,8 @@
   "t3_1y917sy",
   "t3_1y92nsx",
   "t3_1y92p3j",
-  "t3_1y95m6e"
+  "t3_1y95m6e",
+  "t3_1y98hpn"
  ],
  "fails": {},
  "titles": {
@@ -845,9 +845,10 @@
   "weeklyplayernumbersforsomeofthemostpopularps5games": 1795985317.3199534,
   "starwarsorcaconceptart": 1795996928.0438716,
   "drakeisabouttoberevealedasfortnitescaptainx": 1796026611.2907608,
-  "thefullportal2sourcecodehasleakedincludesleftoversfromhalflife2episode3andothervalvegames": 1796038409.7230575
+  "thefullportal2sourcecodehasleakedincludesleftoversfromhalflife2episode3andothervalvegames": 1796038409.7230575,
+  "overbloodcollectionratedbytheesrb": 1796047366.2640486
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796046330.611166
+ "last_ok": 1796047256.361558
 }
