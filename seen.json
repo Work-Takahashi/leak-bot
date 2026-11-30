@@ -845,7 +845,7 @@
   "weeklyplayernumbersforsomeofthemostpopularps5games": 1795985317.3199534,
   "starwarsorcaconceptart": 1795996928.0438716
  },
- "fetch_fail_streak": 0,
+ "fetch_fail_streak": 1,
  "source": "arctic",
  "last_ok": 1796008531.8839023
 }
