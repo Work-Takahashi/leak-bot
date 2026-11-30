@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x0xtkq",
   "t3_1x0y1mj",
   "t3_1x0y7un",
   "t3_1x13aci",
@@ -499,7 +498,8 @@
   "t3_1y99983",
   "t3_1y99owl",
   "t3_1y9b0b0",
-  "t3_1y9evst"
+  "t3_1y9evst",
+  "t3_1y9kifw"
  ],
  "fails": {},
  "titles": {
@@ -848,9 +848,10 @@
   "thefullportal2sourcecodehasleakedincludesleftoversfromhalflife2episode3andothervalvegames": 1796038409.7230575,
   "overbloodcollectionratedbytheesrb": 1796047366.2640486,
   "kirbyandtheworldbeyondcouldbe1stfirstpartyswitch2gameongamekeycard": 1796049182.6601427,
-  "kirbyandtheworldbeyondclassifiedaskeycardbytaiwanesedistributor": 1796049276.5426238
+  "kirbyandtheworldbeyondclassifiedaskeycardbytaiwanesedistributor": 1796049276.5426238,
+  "riotgamesprojectfcharacters": 1796075289.1713076
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796074242.5015762
+ "last_ok": 1796075135.2922914
 }
