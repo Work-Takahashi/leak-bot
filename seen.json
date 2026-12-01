@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1x2sfy6",
-  "t3_1x35do5",
   "t3_1x3dvi6",
   "t3_1x3eacx",
   "t3_1x3k16e",
@@ -499,7 +497,9 @@
   "t3_1yaarex",
   "t3_1yade49",
   "t3_1yae9nk",
-  "t3_1yaehpu"
+  "t3_1yaehpu",
+  "t3_1yaepwk",
+  "t3_1yaew6p"
  ],
  "fails": {},
  "titles": {
@@ -858,7 +858,7 @@
   "projectinvictusfootagecyberpunkfantasygame": 1796155354.60777,
   "biohazardessentialsresidentevilveronicatobecompletelyreimagined": 1796158079.9764493
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796157935.2468343
+ "last_ok": 1796159732.1783264
 }
