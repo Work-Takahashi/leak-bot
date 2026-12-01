@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x0y1mj",
   "t3_1x0y7un",
   "t3_1x13aci",
   "t3_1x16z92",
@@ -499,7 +498,8 @@
   "t3_1y99owl",
   "t3_1y9b0b0",
   "t3_1y9evst",
-  "t3_1y9kifw"
+  "t3_1y9kifw",
+  "t3_1y9nlzi"
  ],
  "fails": {},
  "titles": {
@@ -851,7 +851,7 @@
   "kirbyandtheworldbeyondclassifiedaskeycardbytaiwanesedistributor": 1796049276.5426238,
   "riotgamesprojectfcharacters": 1796075289.1713076
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796081441.82922
+ "last_ok": 1796083254.721723
 }
