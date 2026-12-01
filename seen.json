@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1x2qzdh",
-  "t3_1x2s2ly",
   "t3_1x2sfy6",
   "t3_1x35do5",
   "t3_1x3dvi6",
@@ -499,7 +497,9 @@
   "t3_1ya8rfv",
   "t3_1ya9h5o",
   "t3_1yaarex",
-  "t3_1yade49"
+  "t3_1yade49",
+  "t3_1yae9nk",
+  "t3_1yaehpu"
  ],
  "fails": {},
  "titles": {
@@ -855,9 +855,10 @@
   "tomwarrenmicrosofthasfoundabuyerforarkanelyon": 1796145405.8248527,
   "tomwarrenmicrosoftisclosetofinalizingadealtodivestarkanelyon": 1796145495.7753003,
   "rebsgaminghalostudioswillbeshutdownafterhalofest": 1796147285.2312264,
-  "projectinvictusfootagecyberpunkfantasygame": 1796155354.60777
+  "projectinvictusfootagecyberpunkfantasygame": 1796155354.60777,
+  "biohazardessentialsresidentevilveronicatobecompletelyreimagined": 1796158079.9764493
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796157045.0762362
+ "last_ok": 1796157935.2468343
 }
