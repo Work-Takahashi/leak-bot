@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x13aci",
   "t3_1x16z92",
   "t3_1x1cg58",
   "t3_1x1aype",
@@ -499,7 +498,8 @@
   "t3_1y9evst",
   "t3_1y9kifw",
   "t3_1y9nlzi",
-  "t3_1y9p55s"
+  "t3_1y9p55s",
+  "t3_1y9ynis"
  ],
  "fails": {},
  "titles": {
@@ -849,9 +849,10 @@
   "overbloodcollectionratedbytheesrb": 1796047366.2640486,
   "kirbyandtheworldbeyondcouldbe1stfirstpartyswitch2gameongamekeycard": 1796049182.6601427,
   "kirbyandtheworldbeyondclassifiedaskeycardbytaiwanesedistributor": 1796049276.5426238,
-  "riotgamesprojectfcharacters": 1796075289.1713076
+  "riotgamesprojectfcharacters": 1796075289.1713076,
+  "httpsdiscordgg38sdpzgtzgtavileaksupdated002dlcandeveryproblemyougotwearetoheretohelp": 1796116672.6963534
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796114734.3304307
+ "last_ok": 1796116540.4305406
 }
