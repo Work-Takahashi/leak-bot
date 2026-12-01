@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x1aype",
   "t3_1x1kumq",
   "t3_1x1noij",
   "t3_1x1pw6i",
@@ -499,7 +498,8 @@
   "t3_1y9p55s",
   "t3_1y9ynis",
   "t3_1y9zs46",
-  "t3_1ya04jn"
+  "t3_1ya04jn",
+  "t3_1ya0d6g"
  ],
  "fails": {},
  "titles": {
@@ -852,7 +852,7 @@
   "riotgamesprojectfcharacters": 1796075289.1713076,
   "httpsdiscordgg38sdpzgtzgtavileaksupdated002dlcandeveryproblemyougotwearetoheretohelp": 1796116672.6963534
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796121935.8701603
+ "last_ok": 1796123735.4058733
 }
