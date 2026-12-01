@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1x2jhnp",
-  "t3_1x2kk90",
   "t3_1x2mp5x",
   "t3_1x2ng51",
   "t3_1x2nqcs",
@@ -499,7 +497,9 @@
   "t3_1ya6koo",
   "t3_1ya6n65",
   "t3_1ya6om1",
-  "t3_1ya8c99"
+  "t3_1ya8c99",
+  "t3_1ya8qq2",
+  "t3_1ya8rfv"
  ],
  "fails": {},
  "titles": {
@@ -851,9 +851,11 @@
   "kirbyandtheworldbeyondclassifiedaskeycardbytaiwanesedistributor": 1796049276.5426238,
   "riotgamesprojectfcharacters": 1796075289.1713076,
   "httpsdiscordgg38sdpzgtzgtavileaksupdated002dlcandeveryproblemyougotwearetoheretohelp": 1796116672.6963534,
-  "nintendogoingtoreleasekirbyworldbeyondonmarch4th2027withkeycardonnintendoday": 1796141004.2076213
+  "nintendogoingtoreleasekirbyworldbeyondonmarch4th2027withkeycardonnintendoday": 1796141004.2076213,
+  "tomwarrenmicrosofthasfoundabuyerforarkanelyon": 1796145405.8248527,
+  "tomwarrenmicrosoftisclosetofinalizingadealtodivestarkanelyon": 1796145495.7753003
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796144457.309236
+ "last_ok": 1796145336.5057247
 }
