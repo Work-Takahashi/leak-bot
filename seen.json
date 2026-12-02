@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x4oyub",
   "t3_1x4pbb6",
   "t3_1x4us0t",
   "t3_1x4x03w",
@@ -499,7 +498,8 @@
   "t3_1yb2o6z",
   "t3_1yb3bbc",
   "t3_1yb6dud",
-  "t3_1yb58oq"
+  "t3_1yb58oq",
+  "t3_1yb9jhr"
  ],
  "fails": {},
  "titles": {
@@ -858,9 +858,10 @@
   "projectinvictusfootagecyberpunkfantasygame": 1796155354.60777,
   "biohazardessentialsresidentevilveronicatobecompletelyreimagined": 1796158079.9764493,
   "exlevel5designerdetailsthefallingoutbetweennintendoandlevel5idcomparethistomarvelstudiostryingtofirerobertdowneyjrbecausehecosttoomuch": 1796211278.6058016,
-  "1996stimecommandopostedonpsstorereleasesjan13th2027from2point21sas": 1796236299.4200442
+  "1996stimecommandopostedonpsstorereleasesjan13th2027from2point21sas": 1796236299.4200442,
+  "rockstaremployeesrejectedunionovergtavibonusestensionswithorganizersbadtiming": 1796243633.8344748
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796242536.9332154
+ "last_ok": 1796243454.2920418
 }
