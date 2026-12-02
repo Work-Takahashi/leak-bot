@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x437nt",
   "t3_1x469l9",
   "t3_1x46yks",
   "t3_1x4701z",
@@ -499,7 +498,8 @@
   "t3_1yalnin",
   "t3_1yamye6",
   "t3_1yaw8wv",
-  "t3_1yawnlb"
+  "t3_1yawnlb",
+  "t3_1yax7d4"
  ],
  "fails": {},
  "titles": {
@@ -859,7 +859,7 @@
   "biohazardessentialsresidentevilveronicatobecompletelyreimagined": 1796158079.9764493,
   "exlevel5designerdetailsthefallingoutbetweennintendoandlevel5idcomparethistomarvelstudiostryingtofirerobertdowneyjrbecausehecosttoomuch": 1796211278.6058016
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796213743.0964808
+ "last_ok": 1796215535.8212838
 }
