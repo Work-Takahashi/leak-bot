@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1x4cckt",
-  "t3_1x4g5zz",
   "t3_1x4oyub",
   "t3_1x4pbb6",
   "t3_1x4us0t",
@@ -499,7 +497,9 @@
   "t3_1yb2m8m",
   "t3_1yb2mx6",
   "t3_1yb2o6z",
-  "t3_1yb3bbc"
+  "t3_1yb3bbc",
+  "t3_1yb6dud",
+  "t3_1yb58oq"
  ],
  "fails": {},
  "titles": {
@@ -857,9 +857,10 @@
   "rebsgaminghalostudioswillbeshutdownafterhalofest": 1796147285.2312264,
   "projectinvictusfootagecyberpunkfantasygame": 1796155354.60777,
   "biohazardessentialsresidentevilveronicatobecompletelyreimagined": 1796158079.9764493,
-  "exlevel5designerdetailsthefallingoutbetweennintendoandlevel5idcomparethistomarvelstudiostryingtofirerobertdowneyjrbecausehecosttoomuch": 1796211278.6058016
+  "exlevel5designerdetailsthefallingoutbetweennintendoandlevel5idcomparethistomarvelstudiostryingtofirerobertdowneyjrbecausehecosttoomuch": 1796211278.6058016,
+  "1996stimecommandopostedonpsstorereleasesjan13th2027from2point21sas": 1796236299.4200442
  },
- "fetch_fail_streak": 4,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796230853.355351
+ "last_ok": 1796236249.6807945
 }
