@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x4pbb6",
   "t3_1x4us0t",
   "t3_1x4x03w",
   "t3_1x4x3af",
@@ -499,7 +498,8 @@
   "t3_1yb3bbc",
   "t3_1yb6dud",
   "t3_1yb58oq",
-  "t3_1yb9jhr"
+  "t3_1yb9jhr",
+  "t3_1ybaxui"
  ],
  "fails": {},
  "titles": {
@@ -859,9 +859,10 @@
   "biohazardessentialsresidentevilveronicatobecompletelyreimagined": 1796158079.9764493,
   "exlevel5designerdetailsthefallingoutbetweennintendoandlevel5idcomparethistomarvelstudiostryingtofirerobertdowneyjrbecausehecosttoomuch": 1796211278.6058016,
   "1996stimecommandopostedonpsstorereleasesjan13th2027from2point21sas": 1796236299.4200442,
-  "rockstaremployeesrejectedunionovergtavibonusestensionswithorganizersbadtiming": 1796243633.8344748
+  "rockstaremployeesrejectedunionovergtavibonusestensionswithorganizersbadtiming": 1796243633.8344748,
+  "gta6musicreportedlycostbetween11and16million": 1796247219.462316
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796245259.5460558
+ "last_ok": 1796247046.6339881
 }
