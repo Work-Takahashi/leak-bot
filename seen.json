@@ -1,8 +1,5 @@
 {
  "seen": [
-  "t3_1x5p8jm",
-  "t3_1x5pab0",
-  "t3_1x5pe2n",
   "t3_1x5pi0l",
   "t3_1x5pkdh",
   "t3_1x5plwm",
@@ -499,7 +496,10 @@
   "t3_1ybt2sq",
   "t3_1ybtpjc",
   "t3_1ybtrgt",
-  "t3_1ybubxy"
+  "t3_1ybubxy",
+  "t3_1ybvb6d",
+  "t3_1ybvc0w",
+  "t3_1ybvdum"
  ],
  "fails": {},
  "titles": {
@@ -867,5 +867,5 @@
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796307333.3320775
+ "last_ok": 1796308247.829358
 }
