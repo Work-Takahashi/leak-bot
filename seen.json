@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x6190u",
   "t3_1x61x5x",
   "t3_1x63pw0",
   "t3_1x64yv1",
@@ -499,7 +498,8 @@
   "t3_1ybzuli",
   "t3_1ybzwbj",
   "t3_1yc03ib",
-  "t3_1yc09fx"
+  "t3_1yc09fx",
+  "t3_1yc0xnp"
  ],
  "fails": {},
  "titles": {
@@ -866,7 +866,7 @@
   "accordingtostephentotillonintendoandthirdpartiesmakemuchlessmoneyongamekeycardsthandigital": 1796273293.0489142,
   "starwarszerocompanyratedforswitch2intaiwan": 1796312859.611162
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796319949.2021744
+ "last_ok": 1796321750.0170567
 }
