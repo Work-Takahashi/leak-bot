@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x63pw0",
   "t3_1x64yv1",
   "t3_1x5v6sx",
   "t3_1x6r9bt",
@@ -499,7 +498,8 @@
   "t3_1yc03ib",
   "t3_1yc09fx",
   "t3_1yc0xnp",
-  "t3_1yc1bk6"
+  "t3_1yc1bk6",
+  "t3_1yc3m02"
  ],
  "fails": {},
  "titles": {
@@ -867,7 +867,7 @@
   "starwarszerocompanyratedforswitch2intaiwan": 1796312859.611162,
   "allbioshockgamesaccidentallyfoundtobecomingdecember10samedayasthegameawardstogamepassbeforexboxhidit": 1796322690.3661463
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796327138.3035526
+ "last_ok": 1796328935.3063626
 }
