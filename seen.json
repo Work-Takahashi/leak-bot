@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x5pi0l",
   "t3_1x5pkdh",
   "t3_1x5plwm",
   "t3_1x5q962",
@@ -499,7 +498,8 @@
   "t3_1ybubxy",
   "t3_1ybvb6d",
   "t3_1ybvc0w",
-  "t3_1ybvdum"
+  "t3_1ybvdum",
+  "t3_1ybwpdv"
  ],
  "fails": {},
  "titles": {
@@ -863,9 +863,10 @@
   "gta6musicreportedlycostbetween11and16million": 1796247219.462316,
   "gamefileitcostsnintendo1720toputagameona64gbgamecard": 1796257889.0057843,
   "accordingtostephentotillonintendoandthirdpartiesmakeslessmoneyongamekeycardsthandigital": 1796272526.7416017,
-  "accordingtostephentotillonintendoandthirdpartiesmakemuchlessmoneyongamekeycardsthandigital": 1796273293.0489142
+  "accordingtostephentotillonintendoandthirdpartiesmakemuchlessmoneyongamekeycardsthandigital": 1796273293.0489142,
+  "starwarszerocompanyratedforswitch2intaiwan": 1796312859.611162
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796310934.6635692
+ "last_ok": 1796312742.8631063
 }
