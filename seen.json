@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1x4x03w",
-  "t3_1x4x3af",
   "t3_1x4x77l",
   "t3_1x50u2u",
   "t3_1x514e4",
@@ -499,7 +497,9 @@
   "t3_1yb58oq",
   "t3_1yb9jhr",
   "t3_1ybaxui",
-  "t3_1ybdf82"
+  "t3_1ybdf82",
+  "t3_1ybfneq",
+  "t3_1ybffan"
  ],
  "fails": {},
  "titles": {
@@ -860,9 +860,10 @@
   "exlevel5designerdetailsthefallingoutbetweennintendoandlevel5idcomparethistomarvelstudiostryingtofirerobertdowneyjrbecausehecosttoomuch": 1796211278.6058016,
   "1996stimecommandopostedonpsstorereleasesjan13th2027from2point21sas": 1796236299.4200442,
   "rockstaremployeesrejectedunionovergtavibonusestensionswithorganizersbadtiming": 1796243633.8344748,
-  "gta6musicreportedlycostbetween11and16million": 1796247219.462316
+  "gta6musicreportedlycostbetween11and16million": 1796247219.462316,
+  "gamefileitcostsnintendo1720toputagameona64gbgamecard": 1796257889.0057843
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796256935.7857907
+ "last_ok": 1796257851.3089278
 }
