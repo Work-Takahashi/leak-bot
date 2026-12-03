@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x61x5x",
   "t3_1x63pw0",
   "t3_1x64yv1",
   "t3_1x5v6sx",
@@ -499,7 +498,8 @@
   "t3_1ybzwbj",
   "t3_1yc03ib",
   "t3_1yc09fx",
-  "t3_1yc0xnp"
+  "t3_1yc0xnp",
+  "t3_1yc1bk6"
  ],
  "fails": {},
  "titles": {
@@ -864,9 +864,10 @@
   "gamefileitcostsnintendo1720toputagameona64gbgamecard": 1796257889.0057843,
   "accordingtostephentotillonintendoandthirdpartiesmakeslessmoneyongamekeycardsthandigital": 1796272526.7416017,
   "accordingtostephentotillonintendoandthirdpartiesmakemuchlessmoneyongamekeycardsthandigital": 1796273293.0489142,
-  "starwarszerocompanyratedforswitch2intaiwan": 1796312859.611162
+  "starwarszerocompanyratedforswitch2intaiwan": 1796312859.611162,
+  "allbioshockgamesaccidentallyfoundtobecomingdecember10samedayasthegameawardstogamepassbeforexboxhidit": 1796322690.3661463
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796321750.0170567
+ "last_ok": 1796322650.6792588
 }
