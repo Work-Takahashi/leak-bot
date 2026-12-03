@@ -865,7 +865,7 @@
   "accordingtostephentotillonintendoandthirdpartiesmakeslessmoneyongamekeycardsthandigital": 1796272526.7416017,
   "accordingtostephentotillonintendoandthirdpartiesmakemuchlessmoneyongamekeycardsthandigital": 1796273293.0489142
  },
- "fetch_fail_streak": 0,
+ "fetch_fail_streak": 1,
  "source": "arctic",
  "last_ok": 1796299252.9837985
 }
