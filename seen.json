@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x64yv1",
   "t3_1x5v6sx",
   "t3_1x6r9bt",
   "t3_1x6xy42",
@@ -499,7 +498,8 @@
   "t3_1yc09fx",
   "t3_1yc0xnp",
   "t3_1yc1bk6",
-  "t3_1yc3m02"
+  "t3_1yc3m02",
+  "t3_1yc6br8"
  ],
  "fails": {},
  "titles": {
@@ -865,9 +865,10 @@
   "accordingtostephentotillonintendoandthirdpartiesmakeslessmoneyongamekeycardsthandigital": 1796272526.7416017,
   "accordingtostephentotillonintendoandthirdpartiesmakemuchlessmoneyongamekeycardsthandigital": 1796273293.0489142,
   "starwarszerocompanyratedforswitch2intaiwan": 1796312859.611162,
-  "allbioshockgamesaccidentallyfoundtobecomingdecember10samedayasthegameawardstogamepassbeforexboxhidit": 1796322690.3661463
+  "allbioshockgamesaccidentallyfoundtobecomingdecember10samedayasthegameawardstogamepassbeforexboxhidit": 1796322690.3661463,
+  "bioshocklegacycollectionandinfinitelegacyeditionappearinaustralianratingsdatabase": 1796334450.7710679
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796333444.8121781
+ "last_ok": 1796334335.7056842
 }
