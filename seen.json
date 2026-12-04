@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xa1su3",
   "t3_1xa1xp9",
   "t3_1xa31qy",
   "t3_1xa3gyh",
@@ -499,7 +498,8 @@
   "t3_1yci4xa",
   "t3_1ycq4mt",
   "t3_1ycsvvp",
-  "t3_1ycszyz"
+  "t3_1ycszyz",
+  "t3_1ycu8mn"
  ],
  "fails": {},
  "titles": {
@@ -870,9 +870,10 @@
   "rockstarbasicallyconfirmspcreleaseindmcatakedownnotice": 1796349746.725167,
   "rockstaracknowledgesgta6pcreleaseindmcatakedownnotice": 1796349899.257734,
   "lumoramistbreakersratedforswitch2intaiwan": 1796398353.593032,
-  "jimrevealshisreturnaspeteinkingdomheartsivinapodcast": 1796402807.1234896
+  "jimrevealshisreturnaspeteinkingdomheartsivinapodcast": 1796402807.1234896,
+  "ironmanwaspulledfromthegameawardsaftertrailerleakafteratrailerleakedinaugusteahadtorevampthegamesentiremarketingplan": 1796406501.5755546
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796405446.7397084
+ "last_ok": 1796406335.7061462
 }
