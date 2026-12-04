@@ -870,7 +870,7 @@
   "rockstarbasicallyconfirmspcreleaseindmcatakedownnotice": 1796349746.725167,
   "rockstaracknowledgesgta6pcreleaseindmcatakedownnotice": 1796349899.257734
  },
- "fetch_fail_streak": 0,
+ "fetch_fail_streak": 1,
  "source": "arctic",
  "last_ok": 1796361332.8966243
 }
