@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x5v6sx",
   "t3_1x6r9bt",
   "t3_1x6xy42",
   "t3_1x7efe0",
@@ -499,7 +498,8 @@
   "t3_1yc0xnp",
   "t3_1yc1bk6",
   "t3_1yc3m02",
-  "t3_1yc6br8"
+  "t3_1yc6br8",
+  "t3_1ycb0f6"
  ],
  "fails": {},
  "titles": {
@@ -868,7 +868,7 @@
   "allbioshockgamesaccidentallyfoundtobecomingdecember10samedayasthegameawardstogamepassbeforexboxhidit": 1796322690.3661463,
   "bioshocklegacycollectionandinfinitelegacyeditionappearinaustralianratingsdatabase": 1796334450.7710679
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796344250.515989
+ "last_ok": 1796346938.2857475
 }
