@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x8dk9i",
   "t3_1x9ba6z",
   "t3_1x9xvqu",
   "t3_1xa1su3",
@@ -499,7 +498,8 @@
   "t3_1ychckg",
   "t3_1ychdzp",
   "t3_1ychz1k",
-  "t3_1yci4xa"
+  "t3_1yci4xa",
+  "t3_1ycq4mt"
  ],
  "fails": {},
  "titles": {
@@ -868,9 +868,10 @@
   "allbioshockgamesaccidentallyfoundtobecomingdecember10samedayasthegameawardstogamepassbeforexboxhidit": 1796322690.3661463,
   "bioshocklegacycollectionandinfinitelegacyeditionappearinaustralianratingsdatabase": 1796334450.7710679,
   "rockstarbasicallyconfirmspcreleaseindmcatakedownnotice": 1796349746.725167,
-  "rockstaracknowledgesgta6pcreleaseindmcatakedownnotice": 1796349899.257734
+  "rockstaracknowledgesgta6pcreleaseindmcatakedownnotice": 1796349899.257734,
+  "lumoramistbreakersratedforswitch2intaiwan": 1796398353.593032
  },
- "fetch_fail_streak": 3,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796394643.662983
+ "last_ok": 1796398246.5391457
 }
