@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1x9ba6z",
   "t3_1x9xvqu",
   "t3_1xa1su3",
   "t3_1xa1xp9",
@@ -499,7 +498,8 @@
   "t3_1ychdzp",
   "t3_1ychz1k",
   "t3_1yci4xa",
-  "t3_1ycq4mt"
+  "t3_1ycq4mt",
+  "t3_1ycsvvp"
  ],
  "fails": {},
  "titles": {
@@ -869,9 +869,10 @@
   "bioshocklegacycollectionandinfinitelegacyeditionappearinaustralianratingsdatabase": 1796334450.7710679,
   "rockstarbasicallyconfirmspcreleaseindmcatakedownnotice": 1796349746.725167,
   "rockstaracknowledgesgta6pcreleaseindmcatakedownnotice": 1796349899.257734,
-  "lumoramistbreakersratedforswitch2intaiwan": 1796398353.593032
+  "lumoramistbreakersratedforswitch2intaiwan": 1796398353.593032,
+  "jimrevealshisreturnaspeteinkingdomheartsivinapodcast": 1796402807.1234896
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796401845.6943328
+ "last_ok": 1796402733.934912
 }
