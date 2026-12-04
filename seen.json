@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xa1xp9",
-  "t3_1xa31qy",
   "t3_1xa3gyh",
   "t3_1xa4v5f",
   "t3_1xaceba",
@@ -499,7 +497,9 @@
   "t3_1ycq4mt",
   "t3_1ycsvvp",
   "t3_1ycszyz",
-  "t3_1ycu8mn"
+  "t3_1ycu8mn",
+  "t3_1ycutm6",
+  "t3_1ycv2tx"
  ],
  "fails": {},
  "titles": {
@@ -873,7 +873,7 @@
   "jimrevealshisreturnaspeteinkingdomheartsivinapodcast": 1796402807.1234896,
   "ironmanwaspulledfromthegameawardsaftertrailerleakafteratrailerleakedinaugusteahadtorevampthegamesentiremarketingplan": 1796406501.5755546
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796406335.7061462
+ "last_ok": 1796408135.4992406
 }
