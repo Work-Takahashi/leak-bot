@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xb9czx",
   "t3_1xbfknr",
   "t3_1xbk3yh",
   "t3_1xbt0q7",
@@ -499,7 +498,8 @@
   "t3_1yd675q",
   "t3_1ydifc5",
   "t3_1ydihrl",
-  "t3_1ydjppq"
+  "t3_1ydjppq",
+  "t3_1ydjxkf"
  ],
  "fails": {},
  "titles": {
@@ -873,9 +873,10 @@
   "jimrevealshisreturnaspeteinkingdomheartsivinapodcast": 1796402807.1234896,
   "ironmanwaspulledfromthegameawardsaftertrailerleakafteratrailerleakedinaugusteahadtorevampthegamesentiremarketingplan": 1796406501.5755546,
   "leakedinfoonriotgamesfootballtitleprojectgflx": 1796420863.0265396,
-  "sourcecodeofvalvesleft4dead2leaked": 1796482981.234212
+  "sourcecodeofvalvesleft4dead2leaked": 1796482981.234212,
+  "leakedgameplayofriotgamesprojectg": 1796483809.4324677
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796482858.5327814
+ "last_ok": 1796483734.787125
 }
