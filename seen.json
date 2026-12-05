@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xbk3yh",
   "t3_1xbt0q7",
   "t3_1xbt520",
   "t3_1xbudbc",
@@ -499,7 +498,8 @@
   "t3_1ydihrl",
   "t3_1ydjppq",
   "t3_1ydjxkf",
-  "t3_1ydn7pk"
+  "t3_1ydn7pk",
+  "t3_1ydoukf"
  ],
  "fails": {},
  "titles": {
@@ -874,9 +874,10 @@
   "ironmanwaspulledfromthegameawardsaftertrailerleakafteratrailerleakedinaugusteahadtorevampthegamesentiremarketingplan": 1796406501.5755546,
   "leakedinfoonriotgamesfootballtitleprojectgflx": 1796420863.0265396,
   "sourcecodeofvalvesleft4dead2leaked": 1796482981.234212,
-  "leakedgameplayofriotgamesprojectg": 1796483809.4324677
+  "leakedgameplayofriotgamesprojectg": 1796483809.4324677,
+  "left4dead2sourcecodehasreportedlyleaked": 1796496376.06497
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796494532.7880824
+ "last_ok": 1796496333.0566394
 }
