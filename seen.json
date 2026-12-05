@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xazai2",
   "t3_1xaykns",
   "t3_1xb1fsd",
   "t3_1xb1g5p",
@@ -499,7 +498,8 @@
   "t3_1yd0yio",
   "t3_1yd1vlv",
   "t3_1yd2c4h",
-  "t3_1yd2obf"
+  "t3_1yd2obf",
+  "t3_1yd5n6t"
  ],
  "fails": {},
  "titles": {
@@ -874,7 +874,7 @@
   "ironmanwaspulledfromthegameawardsaftertrailerleakafteratrailerleakedinaugusteahadtorevampthegamesentiremarketingplan": 1796406501.5755546,
   "leakedinfoonriotgamesfootballtitleprojectgflx": 1796420863.0265396
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796434428.4942214
+ "last_ok": 1796436048.6463323
 }
