@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xcpse3",
   "t3_1xcs94y",
   "t3_1xct23g",
   "t3_1xcvz1d",
@@ -499,7 +498,8 @@
   "t3_1ydw9rx",
   "t3_1ye2955",
   "t3_1ye8yjk",
-  "t3_1ye965r"
+  "t3_1ye965r",
+  "t3_1yeb8yt"
  ],
  "fails": {},
  "titles": {
@@ -877,9 +877,10 @@
   "leakedgameplayofriotgamesprojectg": 1796483809.4324677,
   "left4dead2sourcecodehasreportedlyleaked": 1796496376.06497,
   "billbilkunspyroarealmbeyondwillbeatthegameawards2026ceremonyandthepreordersofthegamewillbelaunchedimmediatelyfromthispresentation": 1796560273.2998326,
-  "kraftonspalworldmobilewebsiteseeminglywentupearlywithclosedbetatestrecruitmentstartingdec14th2026": 1796562172.2507632
+  "kraftonspalworldmobilewebsiteseeminglywentupearlywithclosedbetatestrecruitmentstartingdec14th2026": 1796562172.2507632,
+  "finalfantasy17toberevealedatthegameawardsnextweeknewfemaleprotagonistradicallydifferentartdirection": 1796569465.93627
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796566534.3364646
+ "last_ok": 1796569254.7518542
 }
