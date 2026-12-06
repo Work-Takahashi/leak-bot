@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xco6zq",
   "t3_1xcpse3",
   "t3_1xcs94y",
   "t3_1xct23g",
@@ -499,7 +498,8 @@
   "t3_1ydvpdm",
   "t3_1ydw9rx",
   "t3_1ye2955",
-  "t3_1ye8yjk"
+  "t3_1ye8yjk",
+  "t3_1ye965r"
  ],
  "fails": {},
  "titles": {
@@ -876,9 +876,10 @@
   "sourcecodeofvalvesleft4dead2leaked": 1796482981.234212,
   "leakedgameplayofriotgamesprojectg": 1796483809.4324677,
   "left4dead2sourcecodehasreportedlyleaked": 1796496376.06497,
-  "billbilkunspyroarealmbeyondwillbeatthegameawards2026ceremonyandthepreordersofthegamewillbelaunchedimmediatelyfromthispresentation": 1796560273.2998326
+  "billbilkunspyroarealmbeyondwillbeatthegameawards2026ceremonyandthepreordersofthegamewillbelaunchedimmediatelyfromthispresentation": 1796560273.2998326,
+  "kraftonspalworldmobilewebsiteseeminglywentupearlywithclosedbetatestrecruitmentstartingdec14th2026": 1796562172.2507632
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796560242.6896029
+ "last_ok": 1796562049.4626827
 }
