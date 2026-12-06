@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xcs94y",
-  "t3_1xct23g",
   "t3_1xcvz1d",
   "t3_1xde28f",
   "t3_1xdfhay",
@@ -499,7 +497,9 @@
   "t3_1ye2955",
   "t3_1ye8yjk",
   "t3_1ye965r",
-  "t3_1yeb8yt"
+  "t3_1yeb8yt",
+  "t3_1yeef8y",
+  "t3_1yeeg5t"
  ],
  "fails": {},
  "titles": {
@@ -880,7 +880,7 @@
   "kraftonspalworldmobilewebsiteseeminglywentupearlywithclosedbetatestrecruitmentstartingdec14th2026": 1796562172.2507632,
   "finalfantasy17toberevealedatthegameawardsnextweeknewfemaleprotagonistradicallydifferentartdirection": 1796569465.93627
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796573732.20407
+ "last_ok": 1796575535.8716686
 }
