@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xcn7wc",
   "t3_1xcn90d",
   "t3_1xcna3h",
   "t3_1xcno2m",
@@ -499,7 +498,8 @@
   "t3_1ydscl3",
   "t3_1ydum35",
   "t3_1ydvb8v",
-  "t3_1ydvigw"
+  "t3_1ydvigw",
+  "t3_1ydvpdm"
  ],
  "fails": {},
  "titles": {
@@ -877,7 +877,7 @@
   "leakedgameplayofriotgamesprojectg": 1796483809.4324677,
   "left4dead2sourcecodehasreportedlyleaked": 1796496376.06497
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796514333.7325158
+ "last_ok": 1796516134.1584957
 }
