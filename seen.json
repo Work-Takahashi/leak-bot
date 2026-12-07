@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xdshni",
   "t3_1xe4tlm",
   "t3_1xeasw3",
   "t3_1xec1g2",
@@ -499,7 +498,8 @@
   "t3_1yf03ay",
   "t3_1yf2reu",
   "t3_1yf3ha8",
-  "t3_1yf4pvf"
+  "t3_1yf4pvf",
+  "t3_1yf504l"
  ],
  "fails": {},
  "titles": {
@@ -885,7 +885,7 @@
   "tomwarrenspyroismarchingforwardtoareleaseinthespring": 1796649358.144727,
   "archewayopenbetatestingteamrecruitment": 1796654758.8646507
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796654737.0886
+ "last_ok": 1796657445.9338572
 }
