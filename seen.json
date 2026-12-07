@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xe4tlm",
-  "t3_1xeasw3",
   "t3_1xec1g2",
   "t3_1xelvhl",
   "t3_1xev814",
@@ -499,7 +497,9 @@
   "t3_1yf2reu",
   "t3_1yf3ha8",
   "t3_1yf4pvf",
-  "t3_1yf504l"
+  "t3_1yf504l",
+  "t3_1yf8am8",
+  "t3_1yf8bm1"
  ],
  "fails": {},
  "titles": {
@@ -883,9 +883,11 @@
   "grasshoppermanufacturetrademarksremotecontroldandyinjapan": 1796613405.9683673,
   "titlecotrolwith": 1796621527.2592783,
   "tomwarrenspyroismarchingforwardtoareleaseinthespring": 1796649358.144727,
-  "archewayopenbetatestingteamrecruitment": 1796654758.8646507
+  "archewayopenbetatestingteamrecruitment": 1796654758.8646507,
+  "strangerthanheavenadmentionsthatademoisoutnoweventhoughthereisnodemo": 1796663889.5246346,
+  "2internaldeadrising3videoshavebeenfoundonvimeooneshowinganalternativeversionofthegamefeaturinggaryastheprotagonistinsteadofnick": 1796663930.1797023
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796661044.6915488
+ "last_ok": 1796663739.8811696
 }
