@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xdrj6a",
   "t3_1xdshni",
   "t3_1xe4tlm",
   "t3_1xeasw3",
@@ -499,7 +498,8 @@
   "t3_1yeyzne",
   "t3_1yf03ay",
   "t3_1yf2reu",
-  "t3_1yf3ha8"
+  "t3_1yf3ha8",
+  "t3_1yf4pvf"
  ],
  "fails": {},
  "titles": {
@@ -882,9 +882,10 @@
   "starwarseclipseassets": 1796585676.142891,
   "grasshoppermanufacturetrademarksremotecontroldandyinjapan": 1796613405.9683673,
   "titlecotrolwith": 1796621527.2592783,
-  "tomwarrenspyroismarchingforwardtoareleaseinthespring": 1796649358.144727
+  "tomwarrenspyroismarchingforwardtoareleaseinthespring": 1796649358.144727,
+  "archewayopenbetatestingteamrecruitment": 1796654758.8646507
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796652936.7309275
+ "last_ok": 1796654737.0886
 }
