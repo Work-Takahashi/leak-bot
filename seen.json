@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xec1g2",
   "t3_1xelvhl",
   "t3_1xev814",
   "t3_1xeyqkn",
@@ -499,7 +498,8 @@
   "t3_1yf4pvf",
   "t3_1yf504l",
   "t3_1yf8am8",
-  "t3_1yf8bm1"
+  "t3_1yf8bm1",
+  "t3_1yf9z84"
  ],
  "fails": {},
  "titles": {
@@ -887,7 +887,7 @@
   "strangerthanheavenadmentionsthatademoisoutnoweventhoughthereisnodemo": 1796663889.5246346,
   "2internaldeadrising3videoshavebeenfoundonvimeooneshowinganalternativeversionofthegamefeaturinggaryastheprotagonistinsteadofnick": 1796663930.1797023
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796665533.2417471
+ "last_ok": 1796667334.7609484
 }
