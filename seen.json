@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xdixmv",
   "t3_1xdn4by",
   "t3_1xdrj6a",
   "t3_1xdshni",
@@ -499,7 +498,8 @@
   "t3_1yes9yq",
   "t3_1yeuvyr",
   "t3_1yeyzne",
-  "t3_1yf03ay"
+  "t3_1yf03ay",
+  "t3_1yf2reu"
  ],
  "fails": {},
  "titles": {
@@ -881,9 +881,10 @@
   "finalfantasy17toberevealedatthegameawardsnextweeknewfemaleprotagonistradicallydifferentartdirection": 1796569465.93627,
   "starwarseclipseassets": 1796585676.142891,
   "grasshoppermanufacturetrademarksremotecontroldandyinjapan": 1796613405.9683673,
-  "titlecotrolwith": 1796621527.2592783
+  "titlecotrolwith": 1796621527.2592783,
+  "tomwarrenspyroismarchingforwardtoareleaseinthespring": 1796649358.144727
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796648456.3340626
+ "last_ok": 1796649335.713153
 }
