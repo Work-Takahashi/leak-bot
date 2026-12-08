@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xg8hpn",
-  "t3_1xgae4r",
   "t3_1xgagcw",
   "t3_1xgokuh",
   "t3_1xgng8s",
@@ -499,7 +497,9 @@
   "t3_1yfxa8u",
   "t3_1yfxb1h",
   "t3_1yfxeyf",
-  "t3_1yg1b2x"
+  "t3_1yg1b2x",
+  "t3_1yg1qcu",
+  "t3_1yg21d1"
  ],
  "fails": {},
  "titles": {
@@ -892,7 +892,7 @@
   "3morescreenshotsofthecancelledaspyrkotorremakehavesurfacedshowingtheui": 1796739490.987659,
   "ametroidravenouspreviewwentupearly": 1796747466.5826619
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796747443.654672
+ "last_ok": 1796749255.092381
 }
