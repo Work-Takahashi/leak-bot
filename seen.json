@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xgylv7",
-  "t3_1xgzo48",
   "t3_1xh1hkp",
   "t3_1xh7a8f",
   "t3_1xhdvgd",
@@ -499,7 +497,9 @@
   "t3_1yg43qv",
   "t3_1yg5duh",
   "t3_1yg7s6j",
-  "t3_1yg9oi5"
+  "t3_1yg9oi5",
+  "t3_1ygbptx",
+  "t3_1ygbntm"
  ],
  "fails": {},
  "titles": {
@@ -891,9 +891,10 @@
   "steamachievementsdescriptionsforbioshocktrilogyhavebeenchanged": 1796733164.9256208,
   "3morescreenshotsofthecancelledaspyrkotorremakehavesurfacedshowingtheui": 1796739490.987659,
   "ametroidravenouspreviewwentupearly": 1796747466.5826619,
-  "bioshocksteamadappgotupdatedforanupcomingsaleanditsnewbannershowsabrandnewlittlesistermodel": 1796772688.428174
+  "bioshocksteamadappgotupdatedforanupcomingsaleanditsnewbannershowsabrandnewlittlesistermodel": 1796772688.428174,
+  "infoaboutndsrnintendosinhouseupscalingtechnologyforswitch2hasbeenleaked": 1796773586.7250528
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796772647.0987902
+ "last_ok": 1796773533.337422
 }
