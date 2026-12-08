@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xgvhe7",
-  "t3_1xgvqpr",
   "t3_1xgylv7",
   "t3_1xgzo48",
   "t3_1xh1hkp",
@@ -499,7 +497,9 @@
   "t3_1yg3j8a",
   "t3_1yg3pqn",
   "t3_1yg43qv",
-  "t3_1yg5duh"
+  "t3_1yg5duh",
+  "t3_1yg7s6j",
+  "t3_1yg9oi5"
  ],
  "fails": {},
  "titles": {
@@ -890,9 +890,10 @@
   "back4blood2leakedonsteamdb": 1796704266.7275846,
   "steamachievementsdescriptionsforbioshocktrilogyhavebeenchanged": 1796733164.9256208,
   "3morescreenshotsofthecancelledaspyrkotorremakehavesurfacedshowingtheui": 1796739490.987659,
-  "ametroidravenouspreviewwentupearly": 1796747466.5826619
+  "ametroidravenouspreviewwentupearly": 1796747466.5826619,
+  "bioshocksteamadappgotupdatedforanupcomingsaleanditsnewbannershowsabrandnewlittlesistermodel": 1796772688.428174
  },
- "fetch_fail_streak": 4,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796768133.4358554
+ "last_ok": 1796772647.0987902
 }
