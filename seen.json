@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xg03km",
-  "t3_1xg0y1q",
   "t3_1xg0yd9",
   "t3_1xg11vy",
   "t3_1xg1lqu",
@@ -499,7 +497,9 @@
   "t3_1yfo1x3",
   "t3_1yfo4i9",
   "t3_1yfo4cc",
-  "t3_1yfo8h2"
+  "t3_1yfo8h2",
+  "t3_1yfoqmy",
+  "t3_1yfov23"
  ],
  "fails": {},
  "titles": {
@@ -889,7 +889,7 @@
   "followingupfrommyotherpostnatethehatehasalsojustsaidthekotorremakewillbeattga": 1796680025.8293755,
   "back4blood2leakedonsteamdb": 1796704266.7275846
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796705131.4397495
+ "last_ok": 1796706933.7625139
 }
