@@ -1,9 +1,5 @@
 {
  "seen": [
-  "t3_1xfh3k9",
-  "t3_1xftw14",
-  "t3_1xfx1ig",
-  "t3_1xfzdt7",
   "t3_1xfzhpl",
   "t3_1xg03km",
   "t3_1xg0y1q",
@@ -499,7 +495,11 @@
   "t3_1yfle5c",
   "t3_1yflflz",
   "t3_1yfm90a",
-  "t3_1yfmz0y"
+  "t3_1yfmz0y",
+  "t3_1yfo08n",
+  "t3_1yfo1x3",
+  "t3_1yfo4i9",
+  "t3_1yfo4cc"
  ],
  "fails": {},
  "titles": {
@@ -886,9 +886,10 @@
   "archewayopenbetatestingteamrecruitment": 1796654758.8646507,
   "strangerthanheavenadmentionsthatademoisoutnoweventhoughthereisnodemo": 1796663889.5246346,
   "2internaldeadrising3videoshavebeenfoundonvimeooneshowinganalternativeversionofthegamefeaturinggaryastheprotagonistinsteadofnick": 1796663930.1797023,
-  "followingupfrommyotherpostnatethehatehasalsojustsaidthekotorremakewillbeattga": 1796680025.8293755
+  "followingupfrommyotherpostnatethehatehasalsojustsaidthekotorremakewillbeattga": 1796680025.8293755,
+  "back4blood2leakedonsteamdb": 1796704266.7275846
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796703332.776457
+ "last_ok": 1796704244.5768487
 }
