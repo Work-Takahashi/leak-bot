@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xg6f1s",
   "t3_1xg7k4y",
   "t3_1xg8hpn",
   "t3_1xgae4r",
@@ -499,7 +498,8 @@
   "t3_1yfth5c",
   "t3_1yfw4c5",
   "t3_1yfxa8u",
-  "t3_1yfxb1h"
+  "t3_1yfxb1h",
+  "t3_1yfxeyf"
  ],
  "fails": {},
  "titles": {
@@ -888,9 +888,10 @@
   "2internaldeadrising3videoshavebeenfoundonvimeooneshowinganalternativeversionofthegamefeaturinggaryastheprotagonistinsteadofnick": 1796663930.1797023,
   "followingupfrommyotherpostnatethehatehasalsojustsaidthekotorremakewillbeattga": 1796680025.8293755,
   "back4blood2leakedonsteamdb": 1796704266.7275846,
-  "steamachievementsdescriptionsforbioshocktrilogyhavebeenchanged": 1796733164.9256208
+  "steamachievementsdescriptionsforbioshocktrilogyhavebeenchanged": 1796733164.9256208,
+  "3morescreenshotsofthecancelledaspyrkotorremakehavesurfacedshowingtheui": 1796739490.987659
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796736643.1382978
+ "last_ok": 1796739343.8310351
 }
