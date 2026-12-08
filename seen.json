@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xg5ssa",
   "t3_1xg684u",
   "t3_1xg6adi",
   "t3_1xg6f1s",
@@ -499,7 +498,8 @@
   "t3_1yfprta",
   "t3_1yfrf6l",
   "t3_1yfrle9",
-  "t3_1yfth5c"
+  "t3_1yfth5c",
+  "t3_1yfw4c5"
  ],
  "fails": {},
  "titles": {
@@ -887,9 +887,10 @@
   "strangerthanheavenadmentionsthatademoisoutnoweventhoughthereisnodemo": 1796663889.5246346,
   "2internaldeadrising3videoshavebeenfoundonvimeooneshowinganalternativeversionofthegamefeaturinggaryastheprotagonistinsteadofnick": 1796663930.1797023,
   "followingupfrommyotherpostnatethehatehasalsojustsaidthekotorremakewillbeattga": 1796680025.8293755,
-  "back4blood2leakedonsteamdb": 1796704266.7275846
+  "back4blood2leakedonsteamdb": 1796704266.7275846,
+  "steamachievementsdescriptionsforbioshocktrilogyhavebeenchanged": 1796733164.9256208
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796731253.9653804
+ "last_ok": 1796733045.3102221
 }
