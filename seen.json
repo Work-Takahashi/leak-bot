@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xjjhoo",
-  "t3_1xjkq6o",
   "t3_1xjqhqc",
   "t3_1xjxt1c",
   "t3_1xk925r",
@@ -499,7 +497,9 @@
   "t3_1ygvuei",
   "t3_1ygw26h",
   "t3_1ygx9oq",
-  "t3_1ygxj8j"
+  "t3_1ygxj8j",
+  "t3_1ygyqfz",
+  "t3_1ygyd9y"
  ],
  "fails": {},
  "titles": {
@@ -902,9 +902,10 @@
   "gematsuanewgameplaytrailerforcollectiblemassivelymultiplayeronlinerpgdokevwillairdec16th2026": 1796826736.28661,
   "avalvetestappfromarkanestudioshasbeenaddedtosteamundertheactionandadventuregenres": 1796828572.410275,
   "lqoasisptelimitedhasfiledatrademarkcalledrednameinuspto": 1796836631.1145284,
-  "bandainamcoentertainmenttrademarkedalogoforveininjapanondecember1whichwasmadepublictodaythelogotypeisthesameasthatoftheveininthecodeveinlogo": 1796842018.588316
+  "bandainamcoentertainmenttrademarkedalogoforveininjapanondecember1whichwasmadepublictodaythelogotypeisthesameasthatoftheveininthecodeveinlogo": 1796842018.588316,
+  "wbfuture": 1796845674.836683
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796843734.209745
+ "last_ok": 1796845537.3085916
 }
