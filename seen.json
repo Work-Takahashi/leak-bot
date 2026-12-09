@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xhlmrt",
   "t3_1xhmayc",
   "t3_1xhmwhj",
   "t3_1xho5ax",
@@ -499,7 +498,8 @@
   "t3_1ygbntm",
   "t3_1ygck7t",
   "t3_1yge210",
-  "t3_1yge3f9"
+  "t3_1yge3f9",
+  "t3_1ygf93w"
  ],
  "fails": {},
  "titles": {
@@ -894,7 +894,7 @@
   "bioshocksteamadappgotupdatedforanupcomingsaleanditsnewbannershowsabrandnewlittlesistermodel": 1796772688.428174,
   "infoaboutndsrnintendosinhouseupscalingtechnologyforswitch2hasbeenleaked": 1796773586.7250528
  },
- "fetch_fail_streak": 4,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796782531.314511
+ "last_ok": 1796787041.174908
 }
