@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xklyda",
   "t3_1xkmwp7",
   "t3_1xkrdgh",
   "t3_1xkzoed",
@@ -499,7 +498,8 @@
   "t3_1ygzdg6",
   "t3_1yh0xep",
   "t3_1yh0xes",
-  "t3_1yh2mo2"
+  "t3_1yh2mo2",
+  "t3_1yh3inw"
  ],
  "fails": {},
  "titles": {
@@ -905,7 +905,7 @@
   "bandainamcoentertainmenttrademarkedalogoforveininjapanondecember1whichwasmadepublictodaythelogotypeisthesameasthatoftheveininthecodeveinlogo": 1796842018.588316,
   "wbfuture": 1796845674.836683
  },
- "fetch_fail_streak": 3,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796855443.2109728
+ "last_ok": 1796859044.9069865
 }
