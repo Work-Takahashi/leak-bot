@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xhuk18",
   "t3_1xi90bn",
   "t3_1xidcts",
   "t3_1xiizzt",
@@ -499,7 +498,8 @@
   "t3_1ygljtq",
   "t3_1ygmu4t",
   "t3_1ygn64n",
-  "t3_1ygnkvu"
+  "t3_1ygnkvu",
+  "t3_1ygqj35"
  ],
  "fails": {},
  "titles": {
@@ -897,9 +897,10 @@
   "injustice3keyartandscreenshotsleaked": 1796795186.250218,
   "injustice3keyartandscreenshotspotentiallyleaked": 1796807013.3545065,
   "injustice3keyartandscreenshotsleakedaheadofgameawards": 1796812327.155449,
-  "intercelluarrevealsstorydetailsaboutinjustice3thiswillbethefinalgame": 1796813209.4214349
+  "intercelluarrevealsstorydetailsaboutinjustice3thiswillbethefinalgame": 1796813209.4214349,
+  "billbilkunspyroarealmbeyondshouldcomeoutonsundayapril42027thegamewillbeentitledtophysicaleditionsonxboxseriesandps5indiskformatandalsoonnintendoswitch2": 1796824891.988825
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796822134.1582386
+ "last_ok": 1796824853.5586302
 }
