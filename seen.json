@@ -1,9 +1,5 @@
 {
  "seen": [
-  "t3_1xoz9ts",
-  "t3_1xpjx4r",
-  "t3_1xplp9b",
-  "t3_1xppbw7",
   "t3_1xppw31",
   "t3_1xq13y0",
   "t3_1xq40qu",
@@ -499,7 +495,11 @@
   "t3_1yhl9b2",
   "t3_1yhllei",
   "t3_1yhlots",
-  "t3_1yhm0jd"
+  "t3_1yhm0jd",
+  "t3_1yhoo3k",
+  "t3_1yhpf4x",
+  "t3_1yhpdaw",
+  "t3_1yhpegc"
  ],
  "fails": {},
  "titles": {
@@ -917,9 +917,11 @@
   "gta6vicecityairportlogowasleaked3yearsago": 1796902264.1272697,
   "screamercompleteeditionratedfortheswitch2bytheesrb": 1796902307.5944288,
   "starwarsknightsoftheoldrepublicremakegameplayscreenshotsleaked": 1796906764.0037563,
-  "newimageleakfromcrossfiregame": 1796913075.4407845
+  "newimageleakfromcrossfiregame": 1796913075.4407845,
+  "bioshockinfinityhasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926676.1242049,
+  "bioshockinfinitehasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926751.1270792
  },
- "fetch_fail_streak": 5,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796921133.228611
+ "last_ok": 1796926535.0385299
 }
