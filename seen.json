@@ -1,9 +1,5 @@
 {
  "seen": [
-  "t3_1xn4qtl",
-  "t3_1xn5psx",
-  "t3_1xn7mmw",
-  "t3_1xnje7v",
   "t3_1xnjkx7",
   "t3_1xnpg5p",
   "t3_1xn171r",
@@ -499,7 +495,11 @@
   "t3_1yhbj97",
   "t3_1yhbnkg",
   "t3_1yhbnni",
-  "t3_1yhdzos"
+  "t3_1yhdzos",
+  "t3_1yhfd3m",
+  "t3_1yhfn67",
+  "t3_1yhf17q",
+  "t3_1yhfiv9"
  ],
  "fails": {},
  "titles": {
@@ -911,9 +911,11 @@
   "starwarsknightsoftheoldrepublicremake": 1796881609.912508,
   "starwarsknightsoftheoldrepublicremakexboxpageupearlyincludingtrailer": 1796881625.0255713,
   "thefulltrailerforthekotorremakescreenrecordedinapostfromrkotor": 1796883340.233333,
-  "avalvetestappforacapcomdevelopedcoopactionadventuregamehasbeenfound": 1796892363.691871
+  "avalvetestappforacapcomdevelopedcoopactionadventuregamehasbeenfound": 1796892363.691871,
+  "artworkfromprojecttbyriotgamesleakedthecancelledextractionshootermmofpssimilartodestiny2setinvalorantuniverse": 1796899559.9738073,
+  "simpsonshitrunremaketrailerregisteredoneidr": 1796899598.27444
  },
- "fetch_fail_streak": 3,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796895936.5285687
+ "last_ok": 1796899534.878171
 }
