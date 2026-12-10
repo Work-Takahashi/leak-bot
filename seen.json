@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xn0zr4",
   "t3_1xn4qtl",
   "t3_1xn5psx",
   "t3_1xn7mmw",
@@ -499,7 +498,8 @@
   "t3_1yhb8wj",
   "t3_1yhbj97",
   "t3_1yhbnkg",
-  "t3_1yhbnni"
+  "t3_1yhbnni",
+  "t3_1yhdzos"
  ],
  "fails": {},
  "titles": {
@@ -910,9 +910,10 @@
   "theemperorreturnsmarvelrivalsseason12trailerpageforthegameawardsateidr": 1796881576.9277482,
   "starwarsknightsoftheoldrepublicremake": 1796881609.912508,
   "starwarsknightsoftheoldrepublicremakexboxpageupearlyincludingtrailer": 1796881625.0255713,
-  "thefulltrailerforthekotorremakescreenrecordedinapostfromrkotor": 1796883340.233333
+  "thefulltrailerforthekotorremakescreenrecordedinapostfromrkotor": 1796883340.233333,
+  "avalvetestappforacapcomdevelopedcoopactionadventuregamehasbeenfound": 1796892363.691871
  },
- "fetch_fail_streak": 4,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796888741.796956
+ "last_ok": 1796892336.545833
 }
