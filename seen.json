@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xm1wft",
-  "t3_1xm1xti",
   "t3_1xm7254",
   "t3_1xmact4",
   "t3_1xmsfin",
@@ -499,7 +497,9 @@
   "t3_1yh8lry",
   "t3_1yh9x9l",
   "t3_1yha24n",
-  "t3_1yha36x"
+  "t3_1yha36x",
+  "t3_1yhadhh",
+  "t3_1yhaa9u"
  ],
  "fails": {},
  "titles": {
@@ -905,9 +905,10 @@
   "bandainamcoentertainmenttrademarkedalogoforveininjapanondecember1whichwasmadepublictodaythelogotypeisthesameasthatoftheveininthecodeveinlogo": 1796842018.588316,
   "wbfuture": 1796845674.836683,
   "changelistfromsonicteamandsegaaddedtosteamdb": 1796877981.9546168,
-  "newsteamlistingforasonicteamgame": 1796878014.8440087
+  "newsteamlistingforasonicteamgame": 1796878014.8440087,
+  "avalvetestappforwhatappearstobeanewsonicgamehasbeenfound": 1796878972.2019591
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796877939.98878
+ "last_ok": 1796878850.2816925
 }
