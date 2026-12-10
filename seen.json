@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xlj4a8",
-  "t3_1xlp3f2",
   "t3_1xm1wft",
   "t3_1xm1xti",
   "t3_1xm7254",
@@ -499,7 +497,9 @@
   "t3_1yh8gyv",
   "t3_1yh8k0l",
   "t3_1yh8lry",
-  "t3_1yh9x9l"
+  "t3_1yh9x9l",
+  "t3_1yha24n",
+  "t3_1yha36x"
  ],
  "fails": {},
  "titles": {
@@ -903,9 +903,11 @@
   "avalvetestappfromarkanestudioshasbeenaddedtosteamundertheactionandadventuregenres": 1796828572.410275,
   "lqoasisptelimitedhasfiledatrademarkcalledrednameinuspto": 1796836631.1145284,
   "bandainamcoentertainmenttrademarkedalogoforveininjapanondecember1whichwasmadepublictodaythelogotypeisthesameasthatoftheveininthecodeveinlogo": 1796842018.588316,
-  "wbfuture": 1796845674.836683
+  "wbfuture": 1796845674.836683,
+  "changelistfromsonicteamandsegaaddedtosteamdb": 1796877981.9546168,
+  "newsteamlistingforasonicteamgame": 1796878014.8440087
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796877042.119921
+ "last_ok": 1796877939.98878
 }
