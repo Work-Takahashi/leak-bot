@@ -908,7 +908,7 @@
   "newsteamlistingforasonicteamgame": 1796878014.8440087,
   "avalvetestappforwhatappearstobeanewsonicgamehasbeenfound": 1796878972.2019591
  },
- "fetch_fail_streak": 0,
+ "fetch_fail_streak": 1,
  "source": "arctic",
  "last_ok": 1796878850.2816925
 }
