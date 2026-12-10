@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xq8iwp",
   "t3_1xq9vth",
   "t3_1xqa1s7",
   "t3_1xqg2yr",
@@ -499,7 +498,8 @@
   "t3_1yhqg3h",
   "t3_1yhregn",
   "t3_1yhsec0",
-  "t3_1yhtd9k"
+  "t3_1yhtd9k",
+  "t3_1yhvi9t"
  ],
  "fails": {},
  "titles": {
@@ -920,9 +920,10 @@
   "newimageleakfromcrossfiregame": 1796913075.4407845,
   "bioshockinfinityhasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926676.1242049,
   "bioshockinfinitehasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926751.1270792,
-  "pleaselikeandshare": 1796933742.365975
+  "pleaselikeandshare": 1796933742.365975,
+  "newimageleakfromcrossfiregamev2": 1796942758.546358
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796940935.1060524
+ "last_ok": 1796942737.123557
 }
