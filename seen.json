@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xq9vth",
-  "t3_1xqa1s7",
   "t3_1xqg2yr",
   "t3_1xqlan8",
   "t3_1xqfgft",
@@ -499,7 +497,9 @@
   "t3_1yhregn",
   "t3_1yhsec0",
   "t3_1yhtd9k",
-  "t3_1yhvi9t"
+  "t3_1yhvi9t",
+  "t3_1yhwqcc",
+  "t3_1yhwmar"
  ],
  "fails": {},
  "titles": {
@@ -921,9 +921,10 @@
   "bioshockinfinityhasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926676.1242049,
   "bioshockinfinitehasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926751.1270792,
   "pleaselikeandshare": 1796933742.365975,
-  "newimageleakfromcrossfiregamev2": 1796942758.546358
+  "newimageleakfromcrossfiregamev2": 1796942758.546358,
+  "persona6nowshownoncomingsoontogamepass": 1796945500.1021526
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796944532.6946638
+ "last_ok": 1796945445.8868482
 }
