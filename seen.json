@@ -1,8 +1,5 @@
 {
  "seen": [
-  "t3_1xmz68i",
-  "t3_1xmzbbi",
-  "t3_1xmzfy5",
   "t3_1xn0zr4",
   "t3_1xn4qtl",
   "t3_1xn5psx",
@@ -499,7 +496,10 @@
   "t3_1yhb7e2",
   "t3_1yhb2l1",
   "t3_1yhb3q4",
-  "t3_1yhb8wj"
+  "t3_1yhb8wj",
+  "t3_1yhbj97",
+  "t3_1yhbnkg",
+  "t3_1yhbnni"
  ],
  "fails": {},
  "titles": {
@@ -909,9 +909,10 @@
   "avalvetestappforwhatappearstobeanewsonicgamehasbeenfound": 1796878972.2019591,
   "theemperorreturnsmarvelrivalsseason12trailerpageforthegameawardsateidr": 1796881576.9277482,
   "starwarsknightsoftheoldrepublicremake": 1796881609.912508,
-  "starwarsknightsoftheoldrepublicremakexboxpageupearlyincludingtrailer": 1796881625.0255713
+  "starwarsknightsoftheoldrepublicremakexboxpageupearlyincludingtrailer": 1796881625.0255713,
+  "thefulltrailerforthekotorremakescreenrecordedinapostfromrkotor": 1796883340.233333
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796882456.5330381
+ "last_ok": 1796883337.2867239
 }
