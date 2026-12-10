@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xnjkx7",
-  "t3_1xnpg5p",
   "t3_1xn171r",
   "t3_1xntua7",
   "t3_1xnycvi",
@@ -499,7 +497,9 @@
   "t3_1yhfd3m",
   "t3_1yhfn67",
   "t3_1yhf17q",
-  "t3_1yhfiv9"
+  "t3_1yhfiv9",
+  "t3_1yhfwdt",
+  "t3_1yhg540"
  ],
  "fails": {},
  "titles": {
@@ -913,9 +913,11 @@
   "thefulltrailerforthekotorremakescreenrecordedinapostfromrkotor": 1796883340.233333,
   "avalvetestappforacapcomdevelopedcoopactionadventuregamehasbeenfound": 1796892363.691871,
   "artworkfromprojecttbyriotgamesleakedthecancelledextractionshootermmofpssimilartodestiny2setinvalorantuniverse": 1796899559.9738073,
-  "simpsonshitrunremaketrailerregisteredoneidr": 1796899598.27444
+  "simpsonshitrunremaketrailerregisteredoneidr": 1796899598.27444,
+  "gta6vicecityairportlogowasleaked3yearsago": 1796902264.1272697,
+  "screamercompleteeditionratedfortheswitch2bytheesrb": 1796902307.5944288
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796899534.878171
+ "last_ok": 1796902241.356048
 }
