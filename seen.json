@@ -1,13 +1,5 @@
 {
  "seen": [
-  "t3_1xm7254",
-  "t3_1xmact4",
-  "t3_1xmsfin",
-  "t3_1xmubmr",
-  "t3_1xmv9ls",
-  "t3_1xmwpd7",
-  "t3_1xmwpm8",
-  "t3_1xmxxcz",
   "t3_1xmz68i",
   "t3_1xmzbbi",
   "t3_1xmzfy5",
@@ -499,7 +491,15 @@
   "t3_1yha24n",
   "t3_1yha36x",
   "t3_1yhadhh",
-  "t3_1yhaa9u"
+  "t3_1yhaa9u",
+  "t3_1yhanit",
+  "t3_1yhapj7",
+  "t3_1yhavus",
+  "t3_1yhb5sh",
+  "t3_1yhb7e2",
+  "t3_1yhb2l1",
+  "t3_1yhb3q4",
+  "t3_1yhb8wj"
  ],
  "fails": {},
  "titles": {
@@ -906,9 +906,12 @@
   "wbfuture": 1796845674.836683,
   "changelistfromsonicteamandsegaaddedtosteamdb": 1796877981.9546168,
   "newsteamlistingforasonicteamgame": 1796878014.8440087,
-  "avalvetestappforwhatappearstobeanewsonicgamehasbeenfound": 1796878972.2019591
+  "avalvetestappforwhatappearstobeanewsonicgamehasbeenfound": 1796878972.2019591,
+  "theemperorreturnsmarvelrivalsseason12trailerpageforthegameawardsateidr": 1796881576.9277482,
+  "starwarsknightsoftheoldrepublicremake": 1796881609.912508,
+  "starwarsknightsoftheoldrepublicremakexboxpageupearlyincludingtrailer": 1796881625.0255713
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796878850.2816925
+ "last_ok": 1796881537.9422572
 }
