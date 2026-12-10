@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xq40qu",
   "t3_1xq66fl",
   "t3_1xq8iwp",
   "t3_1xq9vth",
@@ -499,7 +498,8 @@
   "t3_1yhpdaw",
   "t3_1yhpegc",
   "t3_1yhqg3h",
-  "t3_1yhregn"
+  "t3_1yhregn",
+  "t3_1yhsec0"
  ],
  "fails": {},
  "titles": {
@@ -919,9 +919,10 @@
   "starwarsknightsoftheoldrepublicremakegameplayscreenshotsleaked": 1796906764.0037563,
   "newimageleakfromcrossfiregame": 1796913075.4407845,
   "bioshockinfinityhasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926676.1242049,
-  "bioshockinfinitehasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926751.1270792
+  "bioshockinfinitehasbeenrenamedtobioshockinfinitelegacyeditionontheepicgamesstore": 1796926751.1270792,
+  "pleaselikeandshare": 1796933742.365975
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796932851.6983354
+ "last_ok": 1796933735.1856513
 }
