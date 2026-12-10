@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xntua7",
   "t3_1xnycvi",
   "t3_1xnyhqd",
   "t3_1xohnj4",
@@ -499,7 +498,8 @@
   "t3_1yhfiv9",
   "t3_1yhfwdt",
   "t3_1yhg540",
-  "t3_1yhgw1u"
+  "t3_1yhgw1u",
+  "t3_1yhjt5j"
  ],
  "fails": {},
  "titles": {
@@ -916,9 +916,10 @@
   "simpsonshitrunremaketrailerregisteredoneidr": 1796899598.27444,
   "gta6vicecityairportlogowasleaked3yearsago": 1796902264.1272697,
   "screamercompleteeditionratedfortheswitch2bytheesrb": 1796902307.5944288,
-  "starwarsknightsoftheoldrepublicremakegameplayscreenshotsleaked": 1796906764.0037563
+  "starwarsknightsoftheoldrepublicremakegameplayscreenshotsleaked": 1796906764.0037563,
+  "newimageleakfromcrossfiregame": 1796913075.4407845
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796912135.7903051
+ "last_ok": 1796913049.2768152
 }
