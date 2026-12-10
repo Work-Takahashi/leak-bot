@@ -912,7 +912,7 @@
   "starwarsknightsoftheoldrepublicremakexboxpageupearlyincludingtrailer": 1796881625.0255713,
   "thefulltrailerforthekotorremakescreenrecordedinapostfromrkotor": 1796883340.233333
  },
- "fetch_fail_streak": 0,
+ "fetch_fail_streak": 1,
  "source": "arctic",
  "last_ok": 1796883337.2867239
 }
