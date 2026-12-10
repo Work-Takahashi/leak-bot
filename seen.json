@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xnycvi",
   "t3_1xnyhqd",
   "t3_1xohnj4",
   "t3_1xokqvl",
@@ -499,7 +498,8 @@
   "t3_1yhfwdt",
   "t3_1yhg540",
   "t3_1yhgw1u",
-  "t3_1yhjt5j"
+  "t3_1yhjt5j",
+  "t3_1yhl9b2"
  ],
  "fails": {},
  "titles": {
@@ -919,7 +919,7 @@
   "starwarsknightsoftheoldrepublicremakegameplayscreenshotsleaked": 1796906764.0037563,
   "newimageleakfromcrossfiregame": 1796913075.4407845
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796914854.9091039
+ "last_ok": 1796916646.710796
 }
