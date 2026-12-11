@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xs5i7s",
   "t3_1xskmqc",
   "t3_1xsl8ry",
   "t3_1xsotfp",
@@ -499,7 +498,8 @@
   "t3_1yiawhb",
   "t3_1yiaxy5",
   "t3_1yiayg8",
-  "t3_1yic9a1"
+  "t3_1yic9a1",
+  "t3_1yilssg"
  ],
  "fails": {},
  "titles": {
@@ -923,9 +923,10 @@
   "pleaselikeandshare": 1796933742.365975,
   "newimageleakfromcrossfiregamev2": 1796942758.546358,
   "persona6nowshownoncomingsoontogamepass": 1796945500.1021526,
-  "persona6nowvisibleoncomingsoontogamepass": 1796946368.7808602
+  "persona6nowvisibleoncomingsoontogamepass": 1796946368.7808602,
+  "newdetailsaboutprojectt": 1797023756.2706861
  },
- "fetch_fail_streak": 5,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797018335.7080054
+ "last_ok": 1797023733.4450507
 }
