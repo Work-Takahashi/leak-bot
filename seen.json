@@ -925,7 +925,7 @@
   "persona6nowshownoncomingsoontogamepass": 1796945500.1021526,
   "persona6nowvisibleoncomingsoontogamepass": 1796946368.7808602
  },
- "fetch_fail_streak": 0,
+ "fetch_fail_streak": 1,
  "source": "arctic",
  "last_ok": 1796949044.1574152
 }
