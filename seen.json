@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xrvxlv",
-  "t3_1xra6p6",
   "t3_1xrx6rm",
   "t3_1xs0kjf",
   "t3_1xs1zwb",
@@ -499,7 +497,9 @@
   "t3_1yi39cs",
   "t3_1yi42h8",
   "t3_1yi5v09",
-  "t3_1yi6y3f"
+  "t3_1yi6y3f",
+  "t3_1yi8b6s",
+  "t3_1yi8sk0"
  ],
  "fails": {},
  "titles": {
@@ -925,7 +925,7 @@
   "persona6nowshownoncomingsoontogamepass": 1796945500.1021526,
   "persona6nowvisibleoncomingsoontogamepass": 1796946368.7808602
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1796984139.3467786
+ "last_ok": 1796986851.5080032
 }
