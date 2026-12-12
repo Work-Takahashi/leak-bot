@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xsotfp",
   "t3_1xswnls",
   "t3_1xsy85k",
   "t3_1xsyfbp",
@@ -499,7 +498,8 @@
   "t3_1yic9a1",
   "t3_1yilssg",
   "t3_1yiw17t",
-  "t3_1yj13v5"
+  "t3_1yj13v5",
+  "t3_1yj3f50"
  ],
  "fails": {},
  "titles": {
@@ -924,9 +924,10 @@
   "newimageleakfromcrossfiregamev2": 1796942758.546358,
   "persona6nowshownoncomingsoontogamepass": 1796945500.1021526,
   "persona6nowvisibleoncomingsoontogamepass": 1796946368.7808602,
-  "newdetailsaboutprojectt": 1797023756.2706861
+  "newdetailsaboutprojectt": 1797023756.2706861,
+  "theintrocutscenetotheupcomingnekomenazihunterhasleakedinitsentirety": 1797081404.4802501
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797080450.2283974
+ "last_ok": 1797081339.0116541
 }
