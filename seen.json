@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xsy85k",
   "t3_1xsyfbp",
   "t3_1xt0prz",
   "t3_1xt1ffd",
@@ -499,7 +498,8 @@
   "t3_1yiw17t",
   "t3_1yj13v5",
   "t3_1yj3f50",
-  "t3_1yj9o63"
+  "t3_1yj9o63",
+  "t3_1yjg7vz"
  ],
  "fails": {},
  "titles": {
@@ -927,7 +927,7 @@
   "newdetailsaboutprojectt": 1797023756.2706861,
   "theintrocutscenetotheupcomingnekomenazihunterhasleakedinitsentirety": 1797081404.4802501
  },
- "fetch_fail_streak": 8,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797109249.1829088
+ "last_ok": 1797117336.7918522
 }
