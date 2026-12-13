@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xt3tvs",
   "t3_1xt4e0f",
   "t3_1xtfkdu",
   "t3_1xtmomi",
@@ -499,7 +498,8 @@
   "t3_1yjgg21",
   "t3_1yjgo0y",
   "t3_1yjgxyy",
-  "t3_1yjhp5t"
+  "t3_1yjhp5t",
+  "t3_1yju2z0"
  ],
  "fails": {},
  "titles": {
@@ -929,7 +929,7 @@
   "original2006portalbetabuildhaveleakedalongsidepreorangebox2006halflife2maps": 1797120082.7787893,
   "possibleelderscrollsvisentinelleak": 1797121867.1979697
  },
- "fetch_fail_streak": 3,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797165039.4558299
+ "last_ok": 1797168641.9844215
 }
