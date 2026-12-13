@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xt1qum",
   "t3_1xt3tvs",
   "t3_1xt4e0f",
   "t3_1xtfkdu",
@@ -499,7 +498,8 @@
   "t3_1yjg7vz",
   "t3_1yjgg21",
   "t3_1yjgo0y",
-  "t3_1yjgxyy"
+  "t3_1yjgxyy",
+  "t3_1yjhp5t"
  ],
  "fails": {},
  "titles": {
@@ -926,9 +926,10 @@
   "persona6nowvisibleoncomingsoontogamepass": 1796946368.7808602,
   "newdetailsaboutprojectt": 1797023756.2706861,
   "theintrocutscenetotheupcomingnekomenazihunterhasleakedinitsentirety": 1797081404.4802501,
-  "original2006portalbetabuildhaveleakedalongsidepreorangebox2006halflife2maps": 1797120082.7787893
+  "original2006portalbetabuildhaveleakedalongsidepreorangebox2006halflife2maps": 1797120082.7787893,
+  "possibleelderscrollsvisentinelleak": 1797121867.1979697
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797120058.1937609
+ "last_ok": 1797121841.259034
 }
