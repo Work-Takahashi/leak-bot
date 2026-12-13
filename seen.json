@@ -1,8 +1,5 @@
 {
  "seen": [
-  "t3_1xsyfbp",
-  "t3_1xt0prz",
-  "t3_1xt1ffd",
   "t3_1xt1qum",
   "t3_1xt3tvs",
   "t3_1xt4e0f",
@@ -499,7 +496,10 @@
   "t3_1yj13v5",
   "t3_1yj3f50",
   "t3_1yj9o63",
-  "t3_1yjg7vz"
+  "t3_1yjg7vz",
+  "t3_1yjgg21",
+  "t3_1yjgo0y",
+  "t3_1yjgxyy"
  ],
  "fails": {},
  "titles": {
@@ -925,9 +925,10 @@
   "persona6nowshownoncomingsoontogamepass": 1796945500.1021526,
   "persona6nowvisibleoncomingsoontogamepass": 1796946368.7808602,
   "newdetailsaboutprojectt": 1797023756.2706861,
-  "theintrocutscenetotheupcomingnekomenazihunterhasleakedinitsentirety": 1797081404.4802501
+  "theintrocutscenetotheupcomingnekomenazihunterhasleakedinitsentirety": 1797081404.4802501,
+  "original2006portalbetabuildhaveleakedalongsidepreorangebox2006halflife2maps": 1797120082.7787893
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797117336.7918522
+ "last_ok": 1797120058.1937609
 }
