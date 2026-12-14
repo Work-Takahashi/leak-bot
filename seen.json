@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xtvv1f",
   "t3_1xtw3o2",
   "t3_1xtwj0h",
   "t3_1xtzz9m",
@@ -499,7 +498,8 @@
   "t3_1yk9tfz",
   "t3_1ykegu5",
   "t3_1ykfst6",
-  "t3_1ykr6uj"
+  "t3_1ykr6uj",
+  "t3_1yks6cw"
  ],
  "fails": {},
  "titles": {
@@ -930,7 +930,7 @@
   "possibleelderscrollsvisentinelleak": 1797121867.1979697,
   "acompletecollectionofeverycutscenefromthekingdomheartsmissinglinkbetaallin1080pandsomeneverbeforeseenleakedasbeenposted": 1797186744.331036
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797267657.4792295
+ "last_ok": 1797269444.0884705
 }
