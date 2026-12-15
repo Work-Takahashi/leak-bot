@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xtwj0h",
-  "t3_1xtzz9m",
   "t3_1xu16qx",
   "t3_1xu4d96",
   "t3_1xuatt7",
@@ -499,7 +497,9 @@
   "t3_1ykfst6",
   "t3_1ykr6uj",
   "t3_1yks6cw",
-  "t3_1yl0m5u"
+  "t3_1yl0m5u",
+  "t3_1yl2gv2",
+  "t3_1yl1pgm"
  ],
  "fails": {},
  "titles": {
@@ -928,9 +928,10 @@
   "theintrocutscenetotheupcomingnekomenazihunterhasleakedinitsentirety": 1797081404.4802501,
   "original2006portalbetabuildhaveleakedalongsidepreorangebox2006halflife2maps": 1797120082.7787893,
   "possibleelderscrollsvisentinelleak": 1797121867.1979697,
-  "acompletecollectionofeverycutscenefromthekingdomheartsmissinglinkbetaallin1080pandsomeneverbeforeseenleakedasbeenposted": 1797186744.331036
+  "acompletecollectionofeverycutscenefromthekingdomheartsmissinglinkbetaallin1080pandsomeneverbeforeseenleakedasbeenposted": 1797186744.331036,
+  "7thgtavileakout": 1797293764.4077694
  },
- "fetch_fail_streak": 5,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797289258.714007
+ "last_ok": 1797293733.111313
 }
