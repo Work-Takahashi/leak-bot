@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xumvu5",
   "t3_1xulca6",
   "t3_1xup13c",
   "t3_1xur6sw",
@@ -499,7 +498,8 @@
   "t3_1yleq7w",
   "t3_1ylgy9b",
   "t3_1ylifq8",
-  "t3_1yljm5m"
+  "t3_1yljm5m",
+  "t3_1yln5et"
  ],
  "fails": {},
  "titles": {
@@ -932,9 +932,10 @@
   "7thgtavileakout": 1797293764.4077694,
   "tidesofannihilationwillbepartofthenewgameshowcase": 1797319917.4815905,
   "powerstargolfdefinitiveeditionratedforpcxboxseriesbytheesrb": 1797337202.4559455,
-  "nashweedlesaysmetroidravenousdirectonjanuary7th": 1797343329.9986553
+  "nashweedlesaysmetroidravenousdirectonjanuary7th": 1797343329.9986553,
+  "sokingdomheartsofficialinstagrampostedastarwarsteaserlastnight": 1797358581.9331656
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797356732.575148
+ "last_ok": 1797358531.592485
 }
