@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xum8j4",
   "t3_1xumqoz",
   "t3_1xumvu5",
   "t3_1xulca6",
@@ -499,7 +498,8 @@
   "t3_1yl8agd",
   "t3_1yla3jw",
   "t3_1yleq7w",
-  "t3_1ylgy9b"
+  "t3_1ylgy9b",
+  "t3_1ylifq8"
  ],
  "fails": {},
  "titles": {
@@ -934,7 +934,7 @@
   "powerstargolfdefinitiveeditionratedforpcxboxseriesbytheesrb": 1797337202.4559455,
   "nashweedlesaysmetroidravenousdirectonjanuary7th": 1797343329.9986553
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797346853.9115477
+ "last_ok": 1797349543.8623092
 }
