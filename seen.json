@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xuatt7",
   "t3_1xugesq",
   "t3_1xuhdpw",
   "t3_1xum8j4",
@@ -499,7 +498,8 @@
   "t3_1yl2gv2",
   "t3_1yl1pgm",
   "t3_1yl8879",
-  "t3_1yl8agd"
+  "t3_1yl8agd",
+  "t3_1yla3jw"
  ],
  "fails": {},
  "titles": {
@@ -929,9 +929,10 @@
   "original2006portalbetabuildhaveleakedalongsidepreorangebox2006halflife2maps": 1797120082.7787893,
   "possibleelderscrollsvisentinelleak": 1797121867.1979697,
   "acompletecollectionofeverycutscenefromthekingdomheartsmissinglinkbetaallin1080pandsomeneverbeforeseenleakedasbeenposted": 1797186744.331036,
-  "7thgtavileakout": 1797293764.4077694
+  "7thgtavileakout": 1797293764.4077694,
+  "tidesofannihilationwillbepartofthenewgameshowcase": 1797319917.4815905
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797318051.554459
+ "last_ok": 1797319842.2928174
 }
