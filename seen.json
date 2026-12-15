@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xu16qx",
-  "t3_1xu4d96",
   "t3_1xuatt7",
   "t3_1xugesq",
   "t3_1xuhdpw",
@@ -499,7 +497,9 @@
   "t3_1yks6cw",
   "t3_1yl0m5u",
   "t3_1yl2gv2",
-  "t3_1yl1pgm"
+  "t3_1yl1pgm",
+  "t3_1yl8879",
+  "t3_1yl8agd"
  ],
  "fails": {},
  "titles": {
@@ -931,7 +931,7 @@
   "acompletecollectionofeverycutscenefromthekingdomheartsmissinglinkbetaallin1080pandsomeneverbeforeseenleakedasbeenposted": 1797186744.331036,
   "7thgtavileakout": 1797293764.4077694
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797309931.400157
+ "last_ok": 1797311733.4786556
 }
