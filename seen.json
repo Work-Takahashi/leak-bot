@@ -937,7 +937,7 @@
   "deadrisingwreckoningplotdetailsfromaverifiedleak": 1797372935.4440515,
   "duskbloodsvictoryscreen": 1797385534.9028416
  },
- "fetch_fail_streak": 0,
+ "fetch_fail_streak": 1,
  "source": "arctic",
  "last_ok": 1797386454.2523499
 }
