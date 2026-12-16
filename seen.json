@@ -1,7 +1,5 @@
 {
  "seen": [
-  "t3_1xwj3on",
-  "t3_1xwua1s",
   "t3_1xwxklh",
   "t3_1xwxuy1",
   "t3_1xx46on",
@@ -499,7 +497,9 @@
   "t3_1ymawof",
   "t3_1ymb5cb",
   "t3_1ymgo33",
-  "t3_1ymi3k4"
+  "t3_1ymi3k4",
+  "t3_1ymij39",
+  "t3_1ymihkl"
  ],
  "fails": {},
  "titles": {
@@ -938,9 +938,10 @@
   "duskbloodsvictoryscreen": 1797385534.9028416,
   "sandfallinteractivenextgameismidnight": 1797394608.655898,
   "jasonschreierstarwarsknightsoftheoldrepublicwasnearlypulledfromthegameawardsafterleak": 1797431606.5091348,
-  "rebsgamingcjcowanjoinsmethodicalgames": 1797449568.2791216
+  "rebsgamingcjcowanjoinsmethodicalgames": 1797449568.2791216,
+  "ahelldiversiiprototypehasseeminglyleaked": 1797450342.3895872
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797449442.7103157
+ "last_ok": 1797450336.0157123
 }
