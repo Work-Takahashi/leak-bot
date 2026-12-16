@@ -1,8 +1,5 @@
 {
  "seen": [
-  "t3_1xus63x",
-  "t3_1xuse10",
-  "t3_1xut614",
   "t3_1xuxuwg",
   "t3_1xuo8p3",
   "t3_1xv5afk",
@@ -499,7 +496,10 @@
   "t3_1yln5et",
   "t3_1ylnv00",
   "t3_1ylsw07",
-  "t3_1ylwwhc"
+  "t3_1ylwwhc",
+  "t3_1ylzp80",
+  "t3_1ylzrrp",
+  "t3_1ylzt5j"
  ],
  "fails": {},
  "titles": {
@@ -937,7 +937,7 @@
   "deadrisingwreckoningplotdetailsfromaverifiedleak": 1797372935.4440515,
   "duskbloodsvictoryscreen": 1797385534.9028416
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797390934.7054794
+ "last_ok": 1797392742.6883662
 }
