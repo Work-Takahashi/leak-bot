@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xwegd6",
   "t3_1xwftkn",
   "t3_1xwj3on",
   "t3_1xwua1s",
@@ -499,7 +498,8 @@
   "t3_1ym1hty",
   "t3_1ym32io",
   "t3_1ymawof",
-  "t3_1ymb5cb"
+  "t3_1ymb5cb",
+  "t3_1ymgo33"
  ],
  "fails": {},
  "titles": {
@@ -939,7 +939,7 @@
   "sandfallinteractivenextgameismidnight": 1797394608.655898,
   "jasonschreierstarwarsknightsoftheoldrepublicwasnearlypulledfromthegameawardsafterleak": 1797431606.5091348
  },
- "fetch_fail_streak": 1,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797444933.6306746
+ "last_ok": 1797446405.0803502
 }
