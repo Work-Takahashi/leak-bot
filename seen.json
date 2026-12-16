@@ -1,8 +1,5 @@
 {
  "seen": [
-  "t3_1xuo8p3",
-  "t3_1xv5afk",
-  "t3_1xv6itr",
   "t3_1xva5nz",
   "t3_1xvdp13",
   "t3_1xvwkjb",
@@ -499,7 +496,10 @@
   "t3_1ylzp80",
   "t3_1ylzrrp",
   "t3_1ylzt5j",
-  "t3_1ylzzso"
+  "t3_1ylzzso",
+  "t3_1ym082j",
+  "t3_1ym0ab0",
+  "t3_1ym07tl"
  ],
  "fails": {},
  "titles": {
@@ -935,9 +935,10 @@
   "nashweedlesaysmetroidravenousdirectonjanuary7th": 1797343329.9986553,
   "sokingdomheartsofficialinstagrampostedastarwarsteaserlastnight": 1797358581.9331656,
   "deadrisingwreckoningplotdetailsfromaverifiedleak": 1797372935.4440515,
-  "duskbloodsvictoryscreen": 1797385534.9028416
+  "duskbloodsvictoryscreen": 1797385534.9028416,
+  "sandfallinteractivenextgameismidnight": 1797394608.655898
  },
  "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797393646.1792886
+ "last_ok": 1797394532.883804
 }
