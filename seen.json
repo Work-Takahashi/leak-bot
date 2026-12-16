@@ -1,8 +1,5 @@
 {
  "seen": [
-  "t3_1xva5nz",
-  "t3_1xvdp13",
-  "t3_1xvwkjb",
   "t3_1xvwldd",
   "t3_1xw9wqr",
   "t3_1xwaoj5",
@@ -499,7 +496,10 @@
   "t3_1ylzzso",
   "t3_1ym082j",
   "t3_1ym0ab0",
-  "t3_1ym07tl"
+  "t3_1ym07tl",
+  "t3_1ym19j7",
+  "t3_1ym1cdb",
+  "t3_1ym1hty"
  ],
  "fails": {},
  "titles": {
@@ -938,7 +938,7 @@
   "duskbloodsvictoryscreen": 1797385534.9028416,
   "sandfallinteractivenextgameismidnight": 1797394608.655898
  },
- "fetch_fail_streak": 2,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797397250.3266773
+ "last_ok": 1797399932.220118
 }
