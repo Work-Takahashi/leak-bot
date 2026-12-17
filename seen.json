@@ -1,6 +1,5 @@
 {
  "seen": [
-  "t3_1xx46on",
   "t3_1xx46rc",
   "t3_1xx4ajp",
   "t3_1xx9hp4",
@@ -499,7 +498,8 @@
   "t3_1ymij39",
   "t3_1ymihkl",
   "t3_1ymu5xw",
-  "t3_1yn221l"
+  "t3_1yn221l",
+  "t3_1yn5b6l"
  ],
  "fails": {},
  "titles": {
@@ -942,7 +942,7 @@
   "ahelldiversiiprototypehasseeminglyleaked": 1797450342.3895872,
   "ablogpostfrommistudasdiaryreleasedonnovember19thcontainsascreenshotofstudiopro8showingsequencesofaunreleasedcutscenefromxenobladegenesis": 1797483842.5584636
  },
- "fetch_fail_streak": 4,
+ "fetch_fail_streak": 0,
  "source": "arctic",
- "last_ok": 1797519655.9766781
+ "last_ok": 1797524140.015854
 }
